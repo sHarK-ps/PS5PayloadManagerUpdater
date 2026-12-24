@@ -15,7 +15,9 @@
     "type": "Unknown",
     "url": "https://github.com/pegasus-ps5/pegasus-dl/blob/main/LICENSE"
   },
-  "supportedFirmwares": [],
+  "supportedFirmwares": [
+    "4."
+  ],
   "versions": [
     {
       "version": "1.11.0",
